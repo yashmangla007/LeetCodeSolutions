@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1020-number-of-enclaves](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1254-number-of-closed-islands) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1254-number-of-closed-islands) |
 ## Simulation
 |  |
@@ -397,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1254-number-of-closed-islands) |
 ## DP on Trees
 |  |
