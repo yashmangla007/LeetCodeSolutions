@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0877-stone-game](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0877-stone-game) |
 | [1922-count-good-numbers](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/1922-count-good-numbers) |
@@ -441,4 +442,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0207-course-schedule) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/yashmangla007/LeetCodeSolutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
